@@ -1,0 +1,6 @@
+{
+  "name": "かんたん年賀状メーカー",
+  "description": "誰でも、かんたん。気持ちが伝わる年賀状。会員登録不要で美しい年賀状を作成し、PNG・JPG・PDFで保存・印刷できる無料Webサービスです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

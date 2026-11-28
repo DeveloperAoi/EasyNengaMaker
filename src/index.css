@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-size: 16px;
+    font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    background-color: #fcfaf6;
+    color: #1c1917;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  html[data-text-size="standard"] {
+    font-size: 16px;
+  }
+
+  html[data-text-size="large"] {
+    font-size: 18.5px;
+  }
+
+  html[data-text-size="xlarge"] {
+    font-size: 21px;
+  }
+
+  body {
+    margin: 0;
+    background-color: #fcfaf6;
+    color: #1c1917;
+    line-height: 1.65;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #b91c1c;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom Japanese typography utility classes */
+.font-jp-sans {
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+}
+
+.font-jp-serif {
+  font-family: "Noto Serif JP", "Shippori Mincho", "Yu Mincho", serif;
+}
+
+.font-jp-shippori {
+  font-family: "Shippori Mincho", "Noto Serif JP", serif;
+}
+
+.font-jp-maru {
+  font-family: "Zen Maru Gothic", "Noto Sans JP", sans-serif;
+}
+
+.font-jp-brush {
+  font-family: "Yuji Syuku", "Shippori Mincho", "Noto Serif JP", serif;
+}
+
+/* Traditional Washi paper subtle texture */
+.washi-surface {
+  background-color: #fcfaf6;
+  background-image: radial-gradient(rgba(180, 145, 90, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(185, 28, 28, 0.025) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Print Styles for exact Hagaki postcard printing */
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .print-only-sheet img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+}
+
+.print-only-sheet {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
